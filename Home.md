@@ -9,5 +9,5 @@ Bookmark
 
 Thanks for you use the Prod Gallery WP plugin.
 
-Emese
+Emese<br>
 Email : estampel@gmail.com
