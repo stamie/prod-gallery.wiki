@@ -1,13 +1,13 @@
-* Required:
+# Required:
 
-    * Wordpress 6.8.x page
-    * Woocommerce 10.1.x plugin
+* Wordpress 6.8.x page
+* Woocommerce 10.1.x plugin
 
-* Installation guide
+# Installation guide
 
 It can be installed on an existing Wordpress site that also has the WooCommerce plugin installed as follows:
 
-* Free version installation
+## Free version installation
 
 1. In the WP installation section
     1.1. Select the Add Extension menu item in the left menu
