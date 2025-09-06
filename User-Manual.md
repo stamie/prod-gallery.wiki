@@ -1,8 +1,8 @@
-* Free version
+Free version
 
 You can use a short code called [prod-gallery].
 
-** Possible attributes
+Possible attributes
 
 * id: unique identifier for the grid list
     * Example:
