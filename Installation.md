@@ -1,6 +1,6 @@
 * Required:
 
-    * Wordpress 6.8.x oldal
+    * Wordpress 6.8.x page
     * Woocommerce 10.1.x plugin
 
 * Installation guide
